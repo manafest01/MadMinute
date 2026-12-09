@@ -347,7 +347,7 @@ The quiz became a reusable engine that any subject can plug into.
 - The original Electrical Trade subject (107 questions: Fundamentals, Ohm's & Watt's Law, Grounding & Bonding, PPE & Arc Flash, Lockout/Tagout, Transformers, Switchgear) never made it from the Claude-hosted Trades app into this repo. It's back as its own app: `electrical/`.
 - Electrical Engineering Technology (903 questions: Industrial Safety, AC/DC Circuits, Digital Electronics, PLCs, Computer Programming, CAD) came along too, with its 108 vocab flashcards. 1,010 questions total.
 - Built from the NETA engine copy by `tools/elec-build/build_elec.py`; Electrical path runs the original 7 topics first, then EET easy to hard. Storage prefix `mmelec_`.
-- Hub gets an Electrical tile. Cache versions: mm-elec-v1, mm-hub-v3.
+- Hub gets an Electrical tile. Cache versions: mm-elec-v1, mm-hub-v3, mm-auto-v51 (root cache now skips electrical/).
 - Still to do: vocab flashcards for the 7 Electrical Trade topics (none existed in the old build).
 
 ## Which app has what

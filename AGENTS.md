@@ -80,7 +80,7 @@ taught. Symbol drawings live in `shared/mm-symbols.js` (SVG, `120x70` viewBox, w
      `<script>`/`<link>` tag **and** the `CORE` list in that app's `sw.js`. They must match exactly.
    - A shared file used by several apps means bumping it in every app that loads it.
 2. **Never rename or remove saved-progress keys.** Each app has its own prefix: `mmauto_`, `mmbio_`,
-   `mmmus_`, `mmdev_`, `mmneta_` (plus `mmflash_<pack>` for flashcard progress). Pack `storeKey`s
+   `mmmus_`, `mmdev_`, `mmneta_`, `mmelec_` (plus `mmflash_<pack>` for flashcard progress). Pack `storeKey`s
    (for example `mmauto_state_safe`) and pack/topic ids hold users' progress. Add new ones; don't change old ones.
 3. **Keep apps separate.** Each app's `sw.js` skips the other apps' folders. A new app gets its own
    folder, prefix, `sw.js`, manifest and icons, and gets added to the skip list in the root `sw.js`
