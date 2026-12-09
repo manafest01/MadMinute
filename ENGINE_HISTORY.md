@@ -342,23 +342,31 @@ The quiz became a reusable engine that any subject can plug into.
 - Dev and NETA were patched by hand this time: their build scripts are out of date with the root page (the NETA build fails, and the Dev build would pull in unrelated changes). Fix the scripts before the next rebuild.
 - Cache versions: mm-auto-v50, mm-bio-v13, mm-mus-v14, mm-dev-v14, mm-neta-v18, mm-hub-v2.
 
+## Stage 33 — Electrical app restored · 2026-12-08
+
+- The original Electrical Trade subject (107 questions: Fundamentals, Ohm's & Watt's Law, Grounding & Bonding, PPE & Arc Flash, Lockout/Tagout, Transformers, Switchgear) never made it from the Claude-hosted Trades app into this repo. It's back as its own app: `electrical/`.
+- Electrical Engineering Technology (903 questions: Industrial Safety, AC/DC Circuits, Digital Electronics, PLCs, Computer Programming, CAD) came along too, with its 108 vocab flashcards. 1,010 questions total.
+- Built from the NETA engine copy by `tools/elec-build/build_elec.py`; Electrical path runs the original 7 topics first, then EET easy to hard. Storage prefix `mmelec_`.
+- Hub gets an Electrical tile. Cache versions: mm-elec-v1, mm-hub-v3.
+- Still to do: vocab flashcards for the 7 Electrical Trade topics (none existed in the old build).
+
 ## Which app has what
 
-| Feature | Auto `/` | Biology | Music | Dev | NETA |
-|---|:-:|:-:|:-:|:-:|:-:|
-| Placement, ranks, timeline, spaced review | ✓ | ✓ | ✓ | ✓ | ✓ |
-| Offline + home-screen install | ✓ | ✓ | ✓ | ✓ | ✓ |
-| Path card + Free/Guided | ✓ | — | ✓ | ✓ | ✓ |
-| Smart jump | ✓ | — | — | ✓ | ✓ |
-| Staff, keyboard, sound | — | — | ✓ | — | — |
-| Code blocks in questions | — | — | — | ✓ | — |
-| Recall first, Skills checkup, Roadmap (shared file) | ✓ | ✓ | ✓ | ✓ | ✓ |
-| Vocab flashcards + Drill my misses (shared file) | ✓ | — | — | — | ✓ |
-| Flashcards button + hub (shared file) | ✓ | — | — | — | ✓ |
-| Symbol cards in series | ✓ | — | — | — | — |
-| Circuit Lab | ✓ | — | — | — | — |
-| Exploded View (shared file; testing, `?lab=1`) | ✓ | — | — | — | — |
-| Pick up where you left off, Test history (shared file) | ✓ | — | — | — | — |
+| Feature | Auto `/` | Biology | Music | Dev | NETA | Electrical |
+|---|:-:|:-:|:-:|:-:|:-:|:-:|
+| Placement, ranks, timeline, spaced review | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| Offline + home-screen install | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| Path card + Free/Guided | ✓ | — | ✓ | ✓ | ✓ | ✓ |
+| Smart jump | ✓ | — | — | ✓ | ✓ | ✓ |
+| Staff, keyboard, sound | — | — | ✓ | — | — | — |
+| Code blocks in questions | — | — | — | ✓ | — | — |
+| Recall first, Skills checkup, Roadmap (shared file) | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| Vocab flashcards + Drill my misses (shared file) | ✓ | — | — | — | ✓ | ✓ |
+| Flashcards button + hub (shared file) | ✓ | — | — | — | ✓ | ✓ |
+| Symbol cards in series | ✓ | — | — | — | — | — |
+| Circuit Lab | ✓ | — | — | — | — | — |
+| Exploded View (shared file; testing, `?lab=1`) | ✓ | — | — | — | — | — |
+| Pick up where you left off, Test history (shared file) | ✓ | — | — | — | — | — |
 
 ## Ideas parked for later
 

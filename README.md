@@ -72,6 +72,17 @@ A **NETA Path** card walks through all 27 topics, easy to hard. **Vocab flashcar
 
 Add it to a phone's home screen the same way (it gets its own **NETA** icon). Its progress is kept separate from the other apps. Study aid only: questions are original, not NETA's; the ANSI/NETA standards, NFPA 70E and the NEC always win.
 
+## Also here: Mad Minute Electrical
+The original Mad Minute electrical theory, back on the phone side, plus Electrical Engineering Technology. 2 subjects, 13 topics, 1,010 questions.
+- **Electrical Trade** (the original build): electrical fundamentals, Ohm's & Watt's law, grounding & bonding, PPE & arc flash, lockout/tagout, transformers, switchgear
+- **Electrical Engineering Technology**: industrial safety, AC/DC circuits, digital electronics, PLCs, computer programming, CAD
+
+An **Electrical Path** card walks through all 13 topics, easy to hard. Vocab flashcards for the EET topics.
+
+**Open it:** https://manafest01.github.io/MadMinute/electrical/
+
+Add it to a phone's home screen the same way (it gets its own **ELEC** icon). Its progress is kept separate from the other apps.
+
 How the engine got here, stage by stage: [ENGINE_HISTORY.md](ENGINE_HISTORY.md)
 
 ---
