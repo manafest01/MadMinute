@@ -1,1 +1,5 @@
 __pycache__/
+
+# Private keys for the back end. Never upload these.
+.env
+.env.*
